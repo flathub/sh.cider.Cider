@@ -51,8 +51,8 @@ modules:
     sources:
       - type: file
         dest-filename: cider.deb
-        url: https://repo.cider.sh/apt/pool/main/cider-v4.0.17-linux-x64.deb
-        sha256: 09a9e94b4cb27563a418aa7ff12215489ec46af154b3dc41c548262fd0145c95
+        url: https://repo.cider.sh/apt/pool/main/cider_4.1.0_amd64.deb
+        sha256: 9387fd3bed02613f8f53e579b93af6984023f42419830a0409fea5a554feefd3
         only-arches:
           - x86_64
         x-checker-data:
@@ -63,8 +63,8 @@ modules:
           component: main
       - type: file
         dest-filename: cider.deb
-        url: https://repo.cider.sh/apt/pool/main/cider-v4.0.17-linux-arm64.deb
-        sha256: 1c0ebc604df3d3cc8583ed4e113a27748e38cac4ff3ca8d19a7b4e6d2fa74dee
+        url: https://repo.cider.sh/apt/pool/main/cider_4.1.0_arm64.deb
+        sha256: 30bb080d5ecf7cedc66af81c213c1c1b345c9dd4edfd0df051fda87bfd782f39
         only-arches:
           - aarch64
         x-checker-data:
